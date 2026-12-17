@@ -1,9 +1,5 @@
 # Holaa! Soy Juan👋
 
-:test_tube: **Ingeniero Biomédico**
-:film_projector: **Filmmaker en progreso**
-:compass: **Curioso por naturaleza**
-:parachute: **Fan de los extremos**
 
 ## Contacto
 
